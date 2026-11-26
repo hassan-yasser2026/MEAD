@@ -1,0 +1,7 @@
+.expo/
+.env
+node_modules/
+dist/
+backend/data/
+backend/dev.db
+backend/prisma/dev.db
